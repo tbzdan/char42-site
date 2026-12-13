@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Char42 · Hero review</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #30312f; display: flex; flex-direction: column; height: 100dvh; font: 15px system-ui, sans-serif; }
+    nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 5px; padding: 10px; background: #151614; }
+    a, button { border: 1px solid #706e6a; color: #fffcf6; padding: 9px 16px; text-decoration: none; background: none; font: inherit; border-radius: 30px; cursor: pointer; }
+    a[aria-current], button[aria-pressed=true] { background: #feefd9; color: #151614; }
+    a:hover, button:hover { border-color: #fffcf6; }
+    :focus-visible { outline: 2px solid #ff792f; outline-offset: 2px; }
+    button { margin-left: 18px; }
+    iframe { width: 100%; flex: 1; border: none; margin: 0 auto; background: #feefd9; }
+    iframe.phone { max-width: 390px; }
+    @media(max-width: 1150px) {
+      nav { display: grid; grid-template-columns: repeat(4, 1fr); }
+      button { margin-left: 0; font-size: 14px; }
+      a { font-size: 14px; text-align: center; padding-inline: 6px; }
+    }
+    @media(max-width: 735px) {
+      button { display: none; }
+      nav { grid-template-columns: repeat(4, 1fr); }
+      a:last-of-type { grid-column: span 2; }
+    }
+    @media(max-width: 445px) {
+      nav { display: flex; padding: 6px; }
+      a { padding: 6px 9px; font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+  <nav aria-label="Hero options">
+    <a href="#harbour">A · Harbour</a>
+    <a href="#beacon">B · Lighthouse</a>
+    <a href="#alpine">C · Southern Alps</a>
+    <a href="#orbit">D · Orbit</a>
+    <a href="#skyline">E · Waitematā</a>
+    <a href="#rangitoto">F · Rangitoto</a>
+    <a href="#city-of-sails">G · City of Sails</a>
+    <button type="button" aria-pressed="false">Phone view</button>
+  </nav>
+  <iframe title="Char42 homepage"></iframe>
+  <script>
+    const frame = document.querySelector('iframe')
+    const options = [...document.querySelectorAll('nav a')]
+    const phone = document.querySelector('button')
+
+    function preview() {
+      const selected = options.find(link => link.hash === location.hash) || options.at(-1)
+      for (const link of options) link.removeAttribute('aria-current')
+      selected.setAttribute('aria-current', 'true')
+      const art = frame.contentDocument?.querySelector('.hero img')
+      if (!art) return
+      const name = selected.hash.slice(1)
+      const current = name === 'city-of-sails'
+      art.previousElementSibling.media = current ? '(max-width: 680px)' : 'not all'
+      art.src = current ? 'city-of-sails.webp' : '../docs/hero-options/' + name + '.webp'
+      art.classList.toggle('panorama', !current)
+      frame.contentWindow.scrollTo({ top: 0, behavior: 'instant' })
+    }
+
+    frame.addEventListener('load', () => {
+      const doc = frame.contentDocument
+      if (!doc) return
+      const style = doc.createElement('style')
+      style.textContent = '@media(max-width: 680px) { .hero-art.panorama { width: 185%; right: -4%; } }'
+      doc.head.append(style)
+      preview()
+    })
+    window.addEventListener('hashchange', preview)
+    phone.addEventListener('click', () => {
+      phone.setAttribute('aria-pressed', String(frame.classList.toggle('phone')))
+    })
+    frame.src = '../../public/index.html'
+  </script>
+</body>
+</html>
