@@ -22,7 +22,7 @@
 body, h1, h2, h3, p { margin: 0; }
 a { text-decoration: none; color: inherit; }
 img, svg { display: block; }
-a:focus-visible, button:focus-visible, summary:focus-visible {
+a:focus-visible, button:focus-visible {
   outline: 3px solid #1677dc;
   outline-offset: 5px;
 }
@@ -85,7 +85,7 @@ p { font-size: 1.1rem; line-height: 1.58; letter-spacing: -.018em; }
 .logo { width: clamp(136px, 11.4vw, 194px); height: auto; }
 nav { display: flex; gap: clamp(2rem, 3.3vw, 4rem); font-weight: 500; letter-spacing: -.025em; }
 nav a { padding-block: .75rem; }
-nav a:hover, .fine-print a:hover, summary:hover { text-decoration: underline; text-underline-offset: .3em; }
+nav a:hover, .fine-print a:hover { text-decoration: underline; text-underline-offset: .3em; }
 .contact-link {
   justify-self: end;
   border: 1.3px solid;
@@ -163,7 +163,7 @@ nav a:hover, .fine-print a:hover, summary:hover { text-decoration: underline; te
 .app p { align-self: start; font-size: clamp(1rem, 1.18vw, 1.24rem); color: #393936; }
 .app span { font-size: .9rem; margin-top: 1.25rem; font-weight: 540; letter-spacing: -.015em; }
 .app:hover { transform: translateY(-5px); }
-.app:hover .arrow, .email:hover .arrow { translate: 3px -3px; }
+.app:hover .arrow { translate: 3px -3px; }
 
 .split {
   display: grid;
@@ -199,7 +199,6 @@ footer h2 { font-size: 1.25rem; letter-spacing: -.03em; }
   font-weight: 490;
   letter-spacing: -.065em;
 }
-.email .arrow { color: var(--orange); width: 1em; height: 1em; margin-left: .12em; }
 .fine-print {
   display: flex;
   align-items: center;
@@ -212,10 +211,18 @@ footer h2 { font-size: 1.25rem; letter-spacing: -.03em; }
 .fine-print p { font-size: inherit; color: #dddcd5; }
 .fine-print p a { text-decoration: underline; text-underline-offset: 3px; }
 .fine-print .logo { width: 120px; }
-details { margin-left: auto; }
-summary { cursor: pointer; }
-details p { margin-top: .75rem; max-width: 44ch; }
-.top-link { display: inline-flex; align-items: center; gap: .35em; white-space: nowrap; }
+.footer-details {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1.4fr;
+  gap: 2.5rem clamp(2rem, 5vw, 5rem);
+  padding-bottom: 3.5rem;
+}
+.footer-details h3 { font-size: 1rem; letter-spacing: -.01em; margin-bottom: .75rem; }
+.footer-details p, .footer-details li { font-size: .95rem; line-height: 1.6; letter-spacing: 0; color: #dddcd5; }
+.footer-details ul { list-style: none; margin: 0; padding: 0; }
+.footer-details a, .studio p a { text-decoration: underline; text-underline-offset: 3px; }
+cite { font-style: normal; }
+.top-link { margin-left: auto; display: inline-flex; align-items: center; gap: .35em; white-space: nowrap; }
 .top-link .arrow { transform: rotate(-90deg); }
 
 @media (min-width: 1760px) {
@@ -240,9 +247,6 @@ details p { margin-top: .75rem; max-width: 44ch; }
   .app .arrow { justify-self: end; align-self: start; }
   .app p { grid-row: 3; }
   .split { grid-template-columns: 36% 1fr; gap: 10%; }
-  .fine-print { flex-wrap: wrap; }
-  .fine-print > p { width: calc(100% - 150px); }
-  details { margin: 0 auto 0 0; }
 }
 @media (max-width: 680px) {
   .wrap { width: 87%; }
@@ -297,9 +301,8 @@ details p { margin-top: .75rem; max-width: 44ch; }
   .split p { font-size: 1.025rem; }
   .studio img { width: 75%; max-width: 20rem; justify-self: center; }
   .email { font-size: 7.7vw; margin-block: .55em 2.2em; }
-  .fine-print { gap: 1.1rem; align-items: start; }
-  .fine-print > p { width: 100%; }
-  .fine-print details[open] { width: 100%; }
+  .footer-details { grid-template-columns: 1fr; }
+  .fine-print { flex-wrap: wrap; gap: 1.1rem; }
 }
 @media (max-width: 360px) {
   .masthead { gap: .6rem; }

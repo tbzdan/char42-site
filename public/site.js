@@ -27,8 +27,3 @@ document.addEventListener('keydown', event => {
     menu.focus()
   }
 })
-
-const privacy = document.querySelector('footer details')
-privacy.addEventListener('toggle', () => {
-  if (privacy.open) privacy.scrollIntoView({ block: 'nearest' })
-})
