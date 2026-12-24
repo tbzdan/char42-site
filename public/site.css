@@ -198,6 +198,11 @@ footer h2 { font-size: 1.25rem; letter-spacing: -.01em; }
 .top-link { margin-left: auto; display: inline-flex; align-items: center; gap: .35em; white-space: nowrap; }
 .top-link .arrow { transform: rotate(-90deg); }
 
+.not-found { background: var(--sky); }
+.not-found main { min-height: 100vh; padding-block: clamp(1.4rem, 1.9vw, 2.4rem) 4rem; }
+.not-found h1 { margin-top: 18vh; }
+.not-found p { margin: 1.2rem 0 1.8rem; }
+
 @media (min-width: 1760px) {
   .intro { padding-top: 11rem; }
 }
