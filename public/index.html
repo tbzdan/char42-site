@@ -15,6 +15,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="brand/asterisk.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="brand/avatar.png">
+  <link rel="preload" as="font" href="fonts/manrope-bold.woff2" type="font/woff2" crossorigin>
   <link rel="preload" as="font" href="fonts/inter.woff2" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="site.css">
   <script src="site.js" defer></script>
@@ -38,8 +39,8 @@
       <a href="#apps">Apps</a>
       <a href="#principles">Principles</a>
       <a href="#studio">Studio</a>
+      <a href="#contact">Contact</a>
     </nav>
-    <a class="button contact-link" href="#contact">Get in touch <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
   </header>
 
   <main id="main">
@@ -51,7 +52,7 @@
       <div class="wrap intro">
         <h1 id="tagline">Software that<br>respects you<span>.</span></h1>
         <p>Mac, iPhone and iPad apps for client work, travel and photos. No account with us, no subscription. Made in Auckland, New&nbsp;Zealand.</p>
-        <a class="button explore" href="#apps">See the apps <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a class="explore" href="#apps">See the apps <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
     </section>
 
@@ -59,54 +60,60 @@
       <h2 id="apps-title">Our apps</h2>
       <div class="products">
         <a class="app konbito" href="https://www.konbito.com/">
-          <img src="apps/konbito.svg" alt="" width="84" height="84">
+          <img src="apps/konbito.svg" alt="" class="icon" width="84" height="84">
           <h3>Konbito</h3>
           <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg>
           <p>Client notes, saved prompts and text tools, one shortcut away in your Mac menu bar.</p>
-          <span>Mac · Coming soon</span>
+          <span class="availability">Mac <b>Coming soon</b></span>
+          <img class="screen" src="apps/konbito-screen.webp" alt="A Konbito note open beside a calendar and world clocks." width="880" height="550" loading="lazy">
         </a>
         <a class="app noon-penny" href="https://noonpenny.com/">
-          <img src="apps/noon-penny.png" alt="" width="84" height="84">
+          <img src="apps/noon-penny.svg" alt="" class="icon" width="84" height="84">
           <h3>Noon Penny</h3>
           <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg>
-          <p>World clocks and currency conversion, free. Pro adds a call planner, units and tax-free price estimates.</p>
-          <span>iPhone · iPad · Mac · Coming soon</span>
+          <p>World clocks and currency conversion, free. Pro adds a call planner, units and <span class="nowrap">tax-free</span> price estimates.</p>
+          <span class="availability">iPhone · iPad · Mac <b>Coming soon</b></span>
+          <img class="screen" src="apps/noon-penny-screen.webp" alt="Noon Penny in the Mac menu bar, converting US dollars to euros and pounds." width="880" height="550" loading="lazy">
         </a>
         <a class="app culliper" href="https://culliper.app/">
-          <img src="apps/culliper.png" alt="" width="84" height="84">
+          <img src="apps/culliper.png" alt="" class="icon" width="84" height="84">
           <h3>Culliper</h3>
           <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg>
           <p>Group similar photos and keep the best of every burst. Your photos are analysed on your Mac.</p>
-          <span>Mac · Coming soon</span>
+          <span class="availability">Mac <b>Coming soon</b></span>
+          <img class="screen" src="apps/culliper-screen.webp" alt="Culliper comparing two similar photos of a bee side by side." width="880" height="550" loading="lazy">
         </a>
       </div>
     </section>
 
-    <section id="principles" class="philosophy wrap split" aria-labelledby="principles-title">
-      <h2 id="principles-title">No sign-up.<br>No subscription.</h2>
-      <div class="principles">
-        <article>
-          <h3>Your data stays yours</h3>
-          <p>You don’t need an account with us, and we don’t sell your personal data. Culliper has no network permission, so it can’t upload your photos.</p>
-        </article>
-        <article>
-          <h3>You pay once</h3>
-          <p>Konbito and Noon Penny will be free to download, with a one-time purchase for Pro. Culliper will have a 14-day free trial, then a one-time price.</p>
-        </article>
-        <article>
-          <h3>You stay in charge</h3>
-          <p>Culliper suggests the best photo in a burst, and you decide what to keep. Konbito copies the text you choose. It never types or runs anything for you.</p>
-        </article>
+    <section id="principles" class="principles" aria-labelledby="principles-title">
+      <div class="wrap">
+        <h2 id="principles-title"><span class="nowrap">No sign-up.</span> <span class="nowrap">No subscription.</span></h2>
+        <div class="columns">
+          <article>
+            <h3>Your data stays yours</h3>
+            <p>You don’t need an account with us, and we don’t sell your personal data. Culliper has no network permission, so it can’t upload your photos.</p>
+          </article>
+          <article>
+            <h3>You pay once</h3>
+            <p>Konbito and Noon Penny will be free to download, with a one-time purchase for Pro. Culliper will have a 14-day free trial, then a one-time price.</p>
+          </article>
+          <article>
+            <h3>You stay in charge</h3>
+            <p>Culliper suggests the best photo in a burst, and you decide what to keep. Konbito copies the text you choose. It never types or runs anything for you.</p>
+          </article>
+        </div>
       </div>
     </section>
 
     <section id="studio" class="studio" aria-labelledby="studio-title">
-      <div class="wrap split">
-        <img src="brand/orbit.svg" width="460" height="290" loading="lazy" alt="">
+      <div class="wrap">
         <div>
           <h2 id="studio-title">Who makes them</h2>
           <p>Dan Imamura runs Char42 from Auckland, New Zealand, after more than 25 years in enterprise software.</p>
           <p>Char42 is where we make apps for individuals. The company behind it, <a href="https://toolblazer.com/about">ToolBlazer Limited</a>, also makes tools for people who run Salesforce.</p>
+        </div>
+        <div>
           <h3>Why the asterisk?</h3>
           <p>In ASCII, character 42 is the asterisk. In Douglas Adams’ <cite>“The Hitchhiker’s Guide to the Galaxy”</cite>, 42 is the answer to life, the universe and everything. Our apps take on smaller questions, like “Is it too late to call home?”</p>
         </div>
