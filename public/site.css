@@ -142,8 +142,8 @@ nav a:hover, .top-link:hover { text-decoration: underline; text-underline-offset
 .app .arrow { font-size: 1.15rem; transform: rotate(-45deg); }
 .app p, .availability, .screen { grid-column: 1/-1; }
 .app p { align-self: start; font-size: clamp(1rem, 1.13vw, 1.15rem); line-height: 1.55; color: var(--text); }
-.availability { align-self: end; font-size: .9rem; }
-.availability b { font-weight: 600; margin-left: .5em; padding: .3em .7em; border-radius: 99px; background: #ffffffb3; white-space: nowrap; }
+.availability { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .6rem; align-self: end; font-size: .9rem; }
+.availability b { font-weight: 600; padding: .3em .7em; border-radius: 99px; background: #ffffffb3; white-space: nowrap; }
 .screen {
   width: 100%;
   height: auto;
@@ -258,6 +258,7 @@ footer h2 { font-size: 1.25rem; letter-spacing: -.01em; }
   body:has(.menu[hidden]) .intro { padding-top: 8.4rem; }
   .intro { min-height: 0; padding-block: 6.2rem calc(58vw + 1.2rem); }
   h1 { font-size: 12.4vw; }
+  h2 { font-size: min(8.8vw, 2.1rem); }
   .intro p { max-width: 27em; font-size: clamp(1.04rem, 3.7vw, 1.22rem); margin: 1em 0 1.2em; }
   .hero-art { width: 100%; right: 0; mask-image: linear-gradient(transparent, black 14%); }
   .app { grid-template-columns: auto 1fr auto; grid-template-rows: none; gap: 1rem .9rem; padding: 1.4rem; }

@@ -17,7 +17,7 @@ Use plain New Zealand English, sentence case, and direct verbs. Write as “we�
 | Introduction | Say what the apps are for and what they share. Avoid “boutique”, “studio for hire” language and unsupported claims. | “Mac, iPhone and iPad apps for client work, travel and photos.” |
 | Availability | Label anything people can’t download yet. Use the future tense for its price. | “Mac · Coming soon” |
 | Privacy | Explain what happens to a specific kind of data and where. | “Your photos are analysed on your Mac.” |
-| Accounts | Say “no account with us”. App Store purchases and iCloud sync still use an Apple Account. | “No account with us, no subscription.” |
+| Accounts | Say “no account needed”. Avoid “no account” and “no sign-up”, because Noon Penny’s optional Split feature uses an account and keeps groups on our server. | “No account needed, no subscription.” |
 | Choice | Say who makes the final decision. | “Culliper suggests the best photo in a burst, and you decide what to keep.” |
 | Pricing | Distinguish free features, trials, one-time purchases and renewals. Name paid features as paid. | “World clocks and currency conversion, free. Pro adds a call planner, units and tax-free price estimates.” |
 | Ownership | Keep the operator visible and the contact address easy to find. | “Char42 is a brand of ToolBlazer Limited.” |
@@ -48,7 +48,7 @@ The asterisk is ASCII character 42. Four orange spokes are joined and two teal o
 - Use the mark alone for the favicon, [avatar](../public/brand/avatar.png), the hero illustration and the studio section. Don’t repeat it as a bullet or a pattern.
 - The mark has not had a trademark check. Get one in each launch market before the first app ships.
 - Keep clear space around the wordmark equal to at least half the asterisk’s width. Preserve the aspect ratio, orientation, colours and the gap around the teal spokes. Avoid effects, extra outlines and added product names.
-- The header wordmark scales from 136 to 194 px on desktop, about 115 px on phones and 101 px on narrow phones. The footer uses the light version at 120 px.
+- The header wordmark scales from 136 to 194 px on desktop, about 115 px on phones. The footer uses the light version at 120 px.
 
 ### Hero illustration
 
@@ -77,7 +77,7 @@ Use the CSS custom properties in the first seven rows for shared surfaces and te
 | Text · `--text` | `#3A3B38` | App descriptions and editorial copy |
 | Sky · `--sky` | `#FEEFD9` | Hero and studio backgrounds |
 | Paper · `--paper` | `#FFFCF6` | Main background and light text on ink |
-| Divider · `--rule` | `#DEDBD2` | Rules between sections and menu items |
+| Divider · `--rule` | `#DEDBD2` | Lines between mobile menu items |
 | Teal on dark | `#35B8AD` | Two spokes of the mark on ink |
 | Focus | `#1677DC` | Keyboard outline |
 | App backgrounds | `#EEEBFA` / `#E1F0EA` / `#FAEDD5` | Konbito / Noon Penny / Culliper |
@@ -99,7 +99,7 @@ Headings and the footer email use [Manrope Bold](../public/fonts/manrope-bold.wo
 | Body | Inter 400 | 1.08rem | 1.6 | normal |
 | Navigation, button, status | Inter 600 | 0.9–1.15rem | normal | normal |
 
-Break the headline after “that”. On phones the hero heading is 12.4vw. No italic font is loaded, so put book titles in quotation marks. Keep “New Zealand” together and limit longer paragraphs to 56ch.
+Break the headline after “that”. On phones the hero heading is 12.4vw and section headings are `min(8.8vw, 2.1rem)`. No italic font is loaded, so put book titles in quotation marks. Keep “New Zealand” together and limit longer paragraphs to 56ch.
 
 ## Layout and components
 
