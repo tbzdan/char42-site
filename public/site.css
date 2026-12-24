@@ -15,7 +15,7 @@
   --ink: #151614;
   --text: #3a3b38;
   --orange: #ff4b12;
-  --teal: #0b5f60;
+  --teal: #0b7a78;
   --sky: #feefd9;
   --paper: #fffcf6;
   --rule: #dedbd2;
@@ -161,6 +161,7 @@ nav a:hover, .top-link:hover { text-decoration: underline; text-underline-offset
 .studio { background: var(--sky); padding-block: clamp(3.5rem, 6vw, 6.5rem); }
 .studio .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem clamp(3rem, 8vw, 9rem); }
 .studio h2 + p { margin-top: 1.3rem; }
+.mark { width: 5.5rem; height: auto; margin-bottom: 1.3rem; }
 .studio p a, .footer-details a { text-decoration: underline; text-underline-offset: 3px; }
 
 footer { background: var(--ink); color: var(--paper); padding: clamp(3.5rem, 6vw, 6.5rem) 0 2.4rem; }
@@ -255,7 +256,7 @@ footer h2 { font-size: 1.25rem; letter-spacing: -.01em; }
   .masthead:has(.menu[hidden]) nav { display: flex; justify-content: space-between; inset-block-start: 80%; background: none; padding: 0; box-shadow: none; }
   .masthead:has(.menu[hidden]) nav a { border: none; }
   body:has(.menu[hidden]) .intro { padding-top: 8.4rem; }
-  .intro { min-height: 0; padding-block: 6.2rem calc(68vw + 1.2rem); }
+  .intro { min-height: 0; padding-block: 6.2rem calc(58vw + 1.2rem); }
   h1 { font-size: 12.4vw; }
   .intro p { max-width: 27em; font-size: clamp(1.04rem, 3.7vw, 1.22rem); margin: 1em 0 1.2em; }
   .hero-art { width: 100%; right: 0; mask-image: linear-gradient(transparent, black 14%); }
