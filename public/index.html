@@ -4,17 +4,24 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Char42 — Software that respects you.</title>
-  <meta name="description" content="Char42 is a boutique software studio in Auckland, New Zealand. Explore Konbito, Noon Penny and Culliper, everyday apps designed with privacy in mind.">
+  <meta name="description" content="Char42 makes Konbito, Noon Penny and Culliper: Mac, iPhone and iPad apps for client work, travel and photos. No account needed, no subscription.">
   <meta name="theme-color" content="#feefd9">
   <meta name="referrer" content="no-referrer">
   <meta property="og:title" content="Char42 — Software that respects you.">
-  <meta property="og:description" content="Meet the New Zealand studio behind Konbito, Noon Penny and Culliper.">
+  <meta property="og:description" content="Mac, iPhone and iPad apps for client work, travel and photos. No account needed, no subscription.">
+  <link rel="canonical" href="https://www.char42.com/">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="/brand/social.jpg">
-  <meta property="og:image:alt" content="Char42. Software that respects you. Four yachts sail across Auckland Harbour beneath an orange asterisk, with Rangitoto, the Sky Tower and flowering pōhutukawa.">
+  <meta property="og:site_name" content="Char42">
+  <meta property="og:url" content="https://www.char42.com/">
+  <meta property="og:image" content="https://www.char42.com/brand/social.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Char42. Software that respects you. Four yachts sail across Auckland Harbour beneath an asterisk with four orange spokes and two teal ones, with Rangitoto, the Sky Tower and flowering pōhutukawa.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="brand/asterisk.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="brand/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="brand/avatar.png">
+  <link rel="preload" as="font" href="fonts/manrope-bold.woff2" type="font/woff2" crossorigin>
   <link rel="preload" as="font" href="fonts/inter.woff2" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="site.css">
   <script src="site.js" defer></script>
@@ -35,23 +42,23 @@
       </svg>
     </button>
     <nav id="navigation" aria-label="Main">
-      <a href="#apps">Our apps</a>
-      <a href="#philosophy">Philosophy</a>
+      <a href="#apps">Apps</a>
+      <a href="#principles">Principles</a>
       <a href="#studio">Studio</a>
+      <a href="#contact">Contact</a>
     </nav>
-    <a class="button contact-link" href="#contact">Get in touch <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
   </header>
 
   <main id="main">
     <section class="hero" aria-labelledby="tagline">
       <picture>
-        <source media="(max-width: 680px)" srcset="city-of-sails-mobile.webp" width="1402" height="1122">
+        <source media="(max-width: 680px)" srcset="city-of-sails-mobile.webp" width="1200" height="832">
         <img class="hero-art" src="city-of-sails.webp" alt="" fetchpriority="high" width="1920" height="819">
       </picture>
       <div class="wrap intro">
         <h1 id="tagline">Software that<br>respects you<span>.</span></h1>
-        <p>Char42 is a boutique software studio in New&nbsp;Zealand. We design everyday apps with privacy built in and clear pricing from the start.</p>
-        <a class="button explore" href="#apps">Explore our apps <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <p>Mac, iPhone and iPad apps for client work, travel and photos. No account needed, no subscription. Made in Auckland, New&nbsp;Zealand.</p>
+        <a class="explore" href="#apps">See the apps <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
     </section>
 
@@ -59,55 +66,63 @@
       <h2 id="apps-title">Our apps</h2>
       <div class="products">
         <a class="app konbito" href="https://www.konbito.com/">
-          <img src="apps/konbito.svg" alt="" width="84" height="84">
+          <img src="apps/konbito.svg" alt="" class="icon" width="84" height="84">
           <h3>Konbito</h3>
           <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg>
-          <p>Keep notes, prompts, and commands a keyboard shortcut away in your Mac menu bar.</p>
-          <span>Mac</span>
+          <p>Client notes, saved prompts and text tools, one shortcut away in your Mac menu bar.</p>
+          <span class="availability">Mac <b>Coming soon</b></span>
+          <img class="screen" src="apps/konbito-screen.webp" alt="A Konbito note open beside a calendar and world clocks." width="880" height="550" loading="lazy">
         </a>
         <a class="app noon-penny" href="https://noonpenny.com/">
-          <img src="apps/noon-penny.png" alt="" width="84" height="84">
+          <img src="apps/noon-penny.svg" alt="" class="icon" width="84" height="84">
           <h3>Noon Penny</h3>
           <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg>
-          <p>Plan calls across time zones, convert currencies, and compare prices abroad with what you’d pay at home.</p>
-          <span>Mac · iPhone · iPad</span>
+          <p>World clocks and currency conversion, free. Pro adds a call planner, units and <span class="nowrap">tax-free</span> price estimates.</p>
+          <span class="availability">iPhone · iPad · Mac <b>Coming soon</b></span>
+          <img class="screen" src="apps/noon-penny-screen.webp" alt="Noon Penny in the Mac menu bar, converting US dollars to euros and pounds." width="880" height="550" loading="lazy">
         </a>
         <a class="app culliper" href="https://culliper.app/">
-          <img src="apps/culliper.png" alt="" width="84" height="84">
+          <img src="apps/culliper.png" alt="" class="icon" width="84" height="84">
           <h3>Culliper</h3>
           <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg>
-          <p>Group similar photos and pick your favourite from each burst. Every shot stays on your Mac.</p>
-          <span>Mac</span>
+          <p>Group similar photos and keep the best of every burst. Your photos are analysed on your Mac.</p>
+          <span class="availability">Mac <b>Coming soon</b></span>
+          <img class="screen" src="apps/culliper-screen.webp" alt="Culliper comparing two similar photos of a bee side by side." width="880" height="550" loading="lazy">
         </a>
       </div>
     </section>
 
-    <section id="philosophy" class="philosophy wrap split" aria-labelledby="philosophy-title">
-      <h2 id="philosophy-title">Our philosophy</h2>
-      <div class="principles">
-        <article>
-          <h3>Your data belongs to you.</h3>
-          <p>We don’t sell your personal data. Culliper analyses photos on your Mac, so you can review an entire shoot without uploading a single image.</p>
-        </article>
-        <article>
-          <h3>Your time matters.</h3>
-          <p>When you repeat a task every day, a few seconds add up. One keyboard shortcut opens Konbito with the cursor ready for your first word.</p>
-        </article>
-        <article>
-          <h3>You know what you’ll pay.</h3>
-          <p>We explain what’s included before you buy. In Noon Penny, world clocks and currency conversion are free. If you need the Pro tools, you pay once.</p>
-        </article>
+    <section id="principles" class="principles" aria-labelledby="principles-title">
+      <div class="wrap">
+        <h2 id="principles-title"><span class="nowrap">No account needed.</span> <span class="nowrap">No subscription.</span></h2>
+        <div class="columns">
+          <article>
+            <h3>Your data stays yours</h3>
+            <p>You can use every app without an account, and we don’t sell your personal data. Culliper has no network permission, so it can’t upload your photos.</p>
+          </article>
+          <article>
+            <h3>You pay once</h3>
+            <p>Konbito and Noon Penny will be free to download, with a one-time purchase for Pro. Culliper will have a 14-day free trial, then a one-time price.</p>
+          </article>
+          <article>
+            <h3>You stay in charge</h3>
+            <p>Culliper suggests the best photo in a burst, and you decide what to keep. Konbito copies the text you choose. It never types or runs anything for you.</p>
+          </article>
+        </div>
       </div>
     </section>
 
     <section id="studio" class="studio" aria-labelledby="studio-title">
-      <div class="wrap split">
-        <img src="brand/orbit.svg" width="460" height="290" loading="lazy" alt="">
+      <div class="wrap">
         <div>
-          <h2 id="studio-title">The studio</h2>
-          <p>We design, build, and maintain our apps in Auckland, New Zealand. We pay particular attention to the decisions you want to make yourself. Culliper, for example, can suggest the best photo in a burst. You decide which ones to keep.</p>
+          <h2 id="studio-title">Who makes them</h2>
+          <p>Dan Imamura runs Char42 from Auckland, New Zealand, after more than 25 years in enterprise software.</p>
+          <p>Char42 is where we make apps for individuals. The company behind it, <a href="https://toolblazer.com/about">ToolBlazer Limited</a>, also makes tools for people who run Salesforce.</p>
+        </div>
+        <div>
+          <img class="mark" src="brand/asterisk.svg" alt="" width="112" height="112">
           <h3>Why the asterisk?</h3>
-          <p>In ASCII, character 42 is the asterisk. In Douglas Adams’ <cite>The Hitchhiker’s Guide to the Galaxy</cite>, 42 is the answer to life, the universe, and everything. Our apps take on everyday questions like “When can we call without waking anyone up?”</p>
+          <p>In ASCII, character 42 is the asterisk. Ours has four orange spokes and two teal ones, a 4 and a 2. In Douglas Adams’ <cite>“The Hitchhiker’s Guide to the Galaxy”</cite>, 42 is the answer to life, the universe and everything. Our apps take on smaller questions, like “Is it too late to call home?”</p>
         </div>
       </div>
     </section>
@@ -115,15 +130,29 @@
 
   <footer id="contact">
     <div class="wrap">
-      <h2>Get in touch</h2>
-      <a class="email" href="mailto:hello@char42.com?subject=Char42">hello@char42.com <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <h2>Contact</h2>
+      <a class="email" href="mailto:hello@char42.com?subject=Char42">hello@char42.com</a>
+      <div class="footer-details">
+        <section aria-labelledby="support-title">
+          <h3 id="support-title">App support</h3>
+          <ul>
+            <li><a href="https://www.konbito.com/support">Konbito support</a></li>
+            <li><a href="https://noonpenny.com/support">Noon Penny support</a></li>
+            <li><a href="https://culliper.app/support">Culliper support</a></li>
+          </ul>
+        </section>
+        <section id="privacy" aria-labelledby="privacy-title">
+          <h3 id="privacy-title">Website privacy</h3>
+          <p>This site uses no analytics, tracking pixels or cookies. Our host may keep standard request logs, such as your IP address and the time of your visit. If you email us, we use your address and message to respond. Each app’s website explains its own privacy practices.</p>
+        </section>
+        <section aria-labelledby="about-title">
+          <h3 id="about-title">About this site</h3>
+          <p>Char42 is a brand of <a href="https://toolblazer.com/">ToolBlazer Limited</a>, Auckland, New&nbsp;Zealand. The harbour illustration is AI-generated.</p>
+        </section>
+      </div>
       <div class="fine-print">
         <img class="logo" src="brand/char42-light.svg" alt="Char42" width="514" height="112">
-        <p>Char42 is a brand of <a href="https://toolblazer.com/">ToolBlazer Limited</a>.</p>
-        <details>
-          <summary>Website privacy</summary>
-          <p>This site uses no analytics, tracking pixels, or cookies. Our host may keep standard request logs, such as your IP address and the time of your visit. If you email us, we use your address and message to respond. Each app’s website explains its own privacy practices.</p>
-        </details>
+        <p>© 2026 ToolBlazer Limited</p>
         <a class="top-link" href="#top">Back to top <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
     </div>
